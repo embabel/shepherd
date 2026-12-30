@@ -22,7 +22,7 @@ Help manage GitHub developer communities using Embabel.
 
 Goals:
 
-- To help manage Embabel and other open source communities on GitHub deal with activity across multiple repositories.
+- To help Embabel and other open source communities on GitHub deal with activity across multiple repositories.
 
 Privacy:
 

@@ -26,7 +26,7 @@ interface Issue : HasUUID, ForeignObject<GitHub, GHIssue> {
     val company: String?
 
     /**
-     * Get the ful issue details from GitHub API.
+     * Get the full issue details from GitHub API.
      * Parses the htmlUrl to extract repo owner/name and issue number.
      */
     override fun materialize(service: GitHub): GHIssue {

@@ -4,7 +4,7 @@ package com.embabel.shepherd.service
  * Represents the status of an entity that may be newly created or existing.
  * If the entity is new, it may have other new related entities to be saved as well.
  * Callers may want to be aware of this: for example, to save all new entities in a batch
- * or to react to a newly created entities other than the main one.
+ * or to react to newly created entities other than the main one.
  */
 sealed interface EntityStatus<T : Any> {
     val entity: T
